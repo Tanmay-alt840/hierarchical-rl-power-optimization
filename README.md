@@ -56,7 +56,7 @@ The primary goal is to **reduce power spikes, improve energy efficiency, and sta
    - Integrates all components into a unified pipeline
 
 ---
-## 🧪 Tech Stack
+## Tech Stack
 
 - Python
 - PyTorch
@@ -68,7 +68,7 @@ The primary goal is to **reduce power spikes, improve energy efficiency, and sta
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 - Project_Prototype_Model_RL.ipynb # Main implementation notebook
 - dcgm.csv # Input dataset (GPU metrics)
 - README.md # Project documentation
